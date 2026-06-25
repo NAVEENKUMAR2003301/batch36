@@ -300,3 +300,319 @@ console.error(100);
 console.clear()
 
 
+
+
+
+
+
+// DataType 
+
+
+// 1. primitive DataType 
+
+
+//    1. string   - "123"
+
+let one = "batch"
+
+console.log((one));
+
+
+//    2. number  - 123
+
+let two = 123
+
+console.log(typeof(two));
+
+
+//    3. boolean  - true-1 , false-0
+
+let three = true
+
+console.log(typeof(three));
+
+
+//    4. undefined
+
+
+let four ;
+
+console.log(four);
+
+
+//    5. null
+
+
+// let five = prompt()
+
+// console.log(five);
+
+
+
+
+
+
+// 2. non Primitive DataType
+
+//  1. Array - []
+
+
+// example
+
+
+let fruit = ["apple","orange","banana","cherry","pineApple","tomoto","brinjal","RC car"]
+
+console.log(fruit);
+console.log(fruit[0]);
+console.log(fruit[2]);
+
+
+console.log(fruit[fruit.length-2]);
+
+
+// 2. object - {}
+
+
+let All = {
+    frutiVal :  ["apple","banana","cherry","pineApple","orange"],
+    vegVal   :  ["tomoto","brinjal"],
+    thing    :  "RC car"
+}
+
+
+console.log(All.frutiVal[0]);
+console.log(All.frutiVal[3]);
+console.log(All.thing);
+
+
+
+// operator 
+
+// 1. Arithmetic operator 
+
+
+// meaning                   operator 
+
+
+// addition                      + 
+
+console.log(10 + 20);
+
+// subraction                    -
+
+console.log(20 - 10);
+
+// multiplication                *
+
+console.log(10 * 20);
+
+// division                      /
+
+console.log(10 / 10);
+
+
+// modulus                      %
+
+console.log(10 % 10);
+
+
+// Exponencial                 **
+
+
+console.log(5 ** 3);       // 5 ^ 3 = 5 * 5 * 5 = 125
+
+
+//  increament                ++ = +1 
+
+// post inc                   var ++ 
+// pre  inc                   ++  var
+
+// decreament                 -- = -1 
+
+// post dec                    var --
+// pre  dec                    --  var
+
+
+// example 
+
+
+let z1 = 5
+
+++z1
+
+console.log(z1);
+
+console.clear();
+
+// your seaching element first find in variable side means. you can calculate that value side yet variable.
+
+let z2 = 2     // null
+
+    z2 = --z2  // +1+2 = 3
+
+    console.log("z2 :", z2);
+
+
+// your seaching element first find in value side means. you can calculate that entair value.
+
+let z3 = 4   // null
+
+let z4 = ++z3 // ++4
+
+console.log("z3 :",z3); // 5
+console.log("z4 :",z4); // 5
+
+    
+
+
+// Assignment operator 
+
+let val = 20
+let additionVal = 100
+
+    // val = val + additionVal
+
+    val %= additionVal
+
+    console.log(val);
+    
+
+
+
+
+// comparision operator 
+
+
+// meaning         operator           example          result 
+
+
+// lessThen           <                  5 < 4           false
+
+// greaterThen        >                  5 > 4           true 
+
+// lessThenEq         <=                 5 <= 5           true
+
+// greaterThen        >=                 10>=9            true
+
+// loosyTypeEq        ==                 10 == "10"       true
+
+// loosyNotEq         !=                 10 != "10"       false
+
+// strictlyTypeEq     ===                10 === "10"      false
+
+// strictlyNotEq      !==                10 !== 10        false
+
+
+
+
+
+// example :- 
+
+
+console.log(10 === 10);   // true
+console.log(10 !== "10"); // true
+console.log(10 == "10");  // true
+console.log(10 != "10");  // false
+
+
+// Logical Operator 
+
+
+// AND    - &&
+
+// true && true && true = true 
+
+// false && true && true = false
+
+
+// OR     - ||
+
+
+// false || false || false = false 
+
+// true  || false || false = true
+
+
+// NOT    - !
+
+
+// !(true) = false , !(false) = true 
+
+console.log("logical operator");
+
+
+// Question 1
+console.log(25 > 15 && 10 < 20);  // true
+
+// Question 2
+console.log(50 <= 40 || 30 === 30); // true
+
+// Question 3
+console.log(!(100 > 50));  // false
+
+// Question 4
+console.log(20 == "20" && 15 !== "15"); // true
+
+// Question 5
+console.log(45 >= 45 || 10 > 100); // true
+
+// Question 6
+console.log(75 != "75" || 25 < 30); // true
+
+// Question 7
+console.log(60 === "60" && 90 >= 90); // false
+
+// Question 8
+console.log(!(35 <= 35) || 80 > 60);  // true
+
+// Question 9
+console.log((40 > 20 && 15 < 10) || 50 === 50); // true
+
+// Question 10
+console.log((70 !== "70") && !(25 > 30)); // true
+
+
+
+
+console.clear();
+
+
+// Concatination  +
+
+
+let y1 = "spider"
+let y2 = "man"
+
+console.log(y1 + y2);
+
+
+// Template string
+
+
+console.log(`${y1} ghhjgjhg ${y2}`);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// function
+
+// date
+
+
+
+
+
+
