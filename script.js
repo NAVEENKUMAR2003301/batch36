@@ -1,303 +1,303 @@
-// // // javascript
+// // // // // javascript
 
-// // // script writing 
+// // // // // script writing 
 
-// // // Variables 
+// // // // // Variables 
 
-// // // var 
+// // // // // var 
 
-// // // let 
+// // // // // let 
 
-// // // const
-
-
-
-// // // RULES : - 
-
-
-// // // var  
-
-
-// // // 1. Declration     2. intialization
-
-// // var a  =  20
-
-// // // 3. reuse    // 4. reIntialization
-
-// // a  = 40
-
-// // // 5. reDeclration 
-
-// // var a = 60
-
-
-// // console.log(a);
+// // // // // const
 
 
 
-// // // let 
+// // // // // RULES : - 
 
 
-// // // declration   // intialization 
-
-// // let b = 50
-
-// // // reuse        // reIntia
-
-// //     b = 70
+// // // // // var  
 
 
-// // // redeclration
+// // // // // 1. Declration     2. intialization
 
-// // // let b = 80
+// // // // var a  =  20
+
+// // // // // 3. reuse    // 4. reIntialization
+
+// // // // a  = 40
+
+// // // // // 5. reDeclration 
+
+// // // // var a = 60
+
+
+// // // // console.log(a);
+
+
+
+// // // // // let 
+
+
+// // // // // declration   // intialization 
+
+// // // // let b = 50
+
+// // // // // reuse        // reIntia
+
+// // // //     b = 70
+
+
+// // // // // redeclration
+
+// // // // // let b = 80
 
 
 
 
 
-// // console.log(b);
+// // // // console.log(b);
 
 
-// // // const 
+// // // // // const 
 
-// // const c = 50 
+// // // // const c = 50 
  
-// //     //   c = 60
+// // // //     //   c = 60
 
-// // // const c = 60
+// // // // // const c = 60
        
 
 
-// // console.log(c);
+// // // // console.log(c);
 
 
 
 
-// // examples :- 
+// // // // examples :- 
 
-// // ==============================
-// // JavaScript Practice Questions
-// // Topic: var, let, const
-// // ==============================
+// // // // ==============================
+// // // // JavaScript Practice Questions
+// // // // Topic: var, let, const
+// // // // ==============================
 
 
-// // Question 1
-// // What is the output?
+// // // // Question 1
+// // // // What is the output?
 
-// var a = 10;
-// a = 20;
-// var a = 30;
+// // // var a = 10;
+// // // a = 20;
+// // // var a = 30;
 
-// console.log(a);  // 30
+// // // console.log(a);  // 30
 
 
 
-// // Question 2
-// // What is the output?
+// // // // Question 2
+// // // // What is the output?
 
-// let b = 50;
-// b = 80;
+// // // let b = 50;
+// // // b = 80;
 
-// console.log(b);  // 80
+// // // console.log(b);  // 80
 
 
 
-// // Question 3
-// // Will this code execute successfully or show an error?
+// // // // Question 3
+// // // // Will this code execute successfully or show an error?
 
-// let c = 40;
-// // let c = 60;
+// // // let c = 40;
+// // // // let c = 60;
 
-// console.log(c); // syntex error
+// // // console.log(c); // syntex error
 
 
 
-// // Question 4
-// // What happens when this code runs?
+// // // // Question 4
+// // // // What happens when this code runs?
 
-// const d = 100;
-// // d = 200;
+// // // const d = 100;
+// // // // d = 200;
 
-// console.log(d);  // typeError
+// // // console.log(d);  // typeError
 
 
 
-// // Question 5
-// // What is the output?
+// // // // Question 5
+// // // // What is the output?
 
-// var e = 15;
-// var e = 25;
-// e = 35;
+// // // var e = 15;
+// // // var e = 25;
+// // // e = 35;
 
-// console.log(e); // 35
+// // // console.log(e); // 35
 
 
 
-// // Question 6
-// // Find and correct the error.
+// // // // Question 6
+// // // // Find and correct the error.
 
-// const f = 10;
-// // const f = 20;
+// // // const f = 10;
+// // // // const f = 20;
 
-// console.log(f);  // Syntexerror
+// // // console.log(f);  // Syntexerror
 
 
 
-// // Question 7
-// // Predict the output.
+// // // // Question 7
+// // // // Predict the output.
 
-// let g = 5;
+// // // let g = 5;
 
-// g = g + 10;
+// // // g = g + 10;
 
-// console.log(g); // 15
+// // // console.log(g); // 15
 
 
 
-// // Question 8
-// // Which line causes an error?
+// // // // Question 8
+// // // // Which line causes an error?
 
-// var h = 100;
+// // // var h = 100;
 
-// let i = 200;
+// // // let i = 200;
 
-// const j = 300;
+// // // const j = 300;
 
-// h = 150;
-// i = 250;
-// // j = 350;
+// // // h = 150;
+// // // i = 250;
+// // // // j = 350;
 
-// console.log(h, i, j);  // 168 
+// // // console.log(h, i, j);  // 168 
 
 
 
-// // Question 9
-// // What is the output?
+// // // // Question 9
+// // // // What is the output?
 
-// var x = 5;
+// // // var x = 5;
 
-// let y = 10;
+// // // let y = 10;
 
-// const z = 15;
+// // // const z = 15;
 
-// x = x + y;
+// // // x = x + y;
 
-// console.log(x); // 15
+// // // console.log(x); // 15
 
 
 
-// // Question 10
-// // Identify whether each statement is Valid or Invalid.
+// // // // Question 10
+// // // // Identify whether each statement is Valid or Invalid.
 
-// var m = 10;
-// var m = 20;
+// // // var m = 10;
+// // // var m = 20;
 
-// let n = 30;
-// n = 40;
+// // // let n = 30;
+// // // n = 40;
 
-// const p = 50;
+// // // const p = 50;
 
-// // p = 60;
+// // // // p = 60;
 
-// // let n = 70;
+// // // // let n = 70;
 
-// console.log(m);  // 20
-// console.log(n);  // 40
-// console.log(p);  // 50
+// // // console.log(m);  // 20
+// // // console.log(n);  // 40
+// // // console.log(p);  // 50
 
 
 
 
 
-// printing Statement 
+// // // printing Statement 
 
-// 1. console.log()
+// // // 1. console.log()
 
 
-let a = 10 
+// // let a = 10 
 
-console.log(a);
+// // console.log(a);
 
-console.log(100);
+// // console.log(100);
 
 
-// 2. alert()
+// // // 2. alert()
 
-// let b = 20
+// // // let b = 20
 
-// alert(b)
+// // // alert(b)
 
 
-// 3. confirm()
+// // // 3. confirm()
 
-// let c = "did you know js?"
+// // // let c = "did you know js?"
 
-// confirm(c)
+// // // confirm(c)
 
 
-// 4. prompt()
+// // // 4. prompt()
 
-// let d = "what is your name"
+// // // let d = "what is your name"
 
-// prompt(d)
+// // // prompt(d)
 
 
-// 5. document.writeln()
+// // // 5. document.writeln()
 
 
-// document.writeln(345)
+// // // document.writeln(345)
 
 
 
 
-// i want to print "hello" in console side.
+// // // i want to print "hello" in console side.
 
 
-console.log("hello");
+// // console.log("hello");
 
 
 
-// i want tell user side Good morning through pop up.
+// // // i want tell user side Good morning through pop up.
 
-// alert("good morning")
+// // // alert("good morning")
 
 
-// i want to print console side user complete degree.
+// // // i want to print console side user complete degree.
 
-// let userInfo = confirm("did you complete degree !")
+// // // let userInfo = confirm("did you complete degree !")
 
-// console.log(userInfo);
+// // // console.log(userInfo);
 
 
 
-// i want to print user age in console side 
+// // // i want to print user age in console side 
 
-// let userAge = prompt("what is your old!")
+// // // let userAge = prompt("what is your old!")
 
-// console.log("user age :",userAge);
+// // // console.log("user age :",userAge);
 
 
-// i want to print username in ui side.
+// // // i want to print username in ui side.
 
-// let userName = prompt("what is your name :- ")
+// // // let userName = prompt("what is your name :- ")
 
-// document.writeln(userName)
+// // // document.writeln(userName)
 
 
 
-// console mehtod()
+// // // console mehtod()
 
 
-console.log(100);
+// // console.log(100);
 
 
-console.warn(100);
+// // console.warn(100);
 
 
-console.error(100);
+// // console.error(100);
 
 
-console.clear()
+// // console.clear()
 
 
 
@@ -305,657 +305,946 @@ console.clear()
 
 
 
-// DataType 
+// // // DataType 
 
 
-// 1. primitive DataType 
+// // // 1. primitive DataType 
 
 
-//    1. string   - "123"
+// // //    1. string   - "123"
 
-let one = "batch"
+// // let one = "batch"
 
-console.log((one));
+// // console.log((one));
 
 
-//    2. number  - 123
+// // //    2. number  - 123
 
-let two = 123
+// // let two = 123
 
-console.log(typeof(two));
+// // console.log(typeof(two));
 
 
-//    3. boolean  - true-1 , false-0
+// // //    3. boolean  - true-1 , false-0
 
-let three = true
+// // let three = true
 
-console.log(typeof(three));
+// // console.log(typeof(three));
 
 
-//    4. undefined
+// // //    4. undefined
 
 
-let four ;
+// // let four ;
 
-console.log(four);
+// // console.log(four);
 
 
-//    5. null
+// // //    5. null
 
 
-// let five = prompt()
+// // // let five = prompt()
 
-// console.log(five);
+// // // console.log(five);
 
 
 
 
 
 
-// 2. non Primitive DataType
+// // // 2. non Primitive DataType
 
-//  1. Array - []
+// // //  1. Array - []
 
 
-// example
+// // // example
 
 
-let fruit = ["apple","orange","banana","cherry","pineApple","tomoto","brinjal","RC car"]
+// // let fruit = ["apple","orange","banana","cherry","pineApple","tomoto","brinjal","RC car"]
 
-console.log(fruit);
-console.log(fruit[0]);
-console.log(fruit[2]);
+// // console.log(fruit);
+// // console.log(fruit[0]);
+// // console.log(fruit[2]);
 
 
-console.log(fruit[fruit.length-2]);
+// // console.log(fruit[fruit.length-2]);
 
 
-// 2. object - {}
+// // // 2. object - {}
 
 
-let All = {
-    frutiVal :  ["apple","banana","cherry","pineApple","orange"],
-    vegVal   :  ["tomoto","brinjal"],
-    thing    :  "RC car"
-}
+// // let All = {
+// //     frutiVal :  ["apple","banana","cherry","pineApple","orange"],
+// //     vegVal   :  ["tomoto","brinjal"],
+// //     thing    :  "RC car"
+// // }
 
 
-console.log(All.frutiVal[0]);
-console.log(All.frutiVal[3]);
-console.log(All.thing);
+// // console.log(All.frutiVal[0]);
+// // console.log(All.frutiVal[3]);
+// // console.log(All.thing);
 
 
 
-// operator 
+// // // operator 
 
-// 1. Arithmetic operator 
+// // // 1. Arithmetic operator 
 
 
-// meaning                   operator 
+// // // meaning                   operator 
 
 
-// addition                      + 
+// // // addition                      + 
 
-console.log(10 + 20);
+// // console.log(10 + 20);
 
-// subraction                    -
+// // // subraction                    -
 
-console.log(20 - 10);
+// // console.log(20 - 10);
 
-// multiplication                *
+// // // multiplication                *
 
-console.log(10 * 20);
+// // console.log(10 * 20);
 
-// division                      /
+// // // division                      /
 
-console.log(10 / 10);
+// // console.log(10 / 10);
 
 
-// modulus                      %
+// // // modulus                      %
 
-console.log(10 % 10);
+// // console.log(10 % 10);
 
 
-// Exponencial                 **
+// // // Exponencial                 **
 
 
-console.log(5 ** 3);       // 5 ^ 3 = 5 * 5 * 5 = 125
+// // console.log(5 ** 3);       // 5 ^ 3 = 5 * 5 * 5 = 125
 
 
-//  increament                ++ = +1 
+// // //  increament                ++ = +1 
 
-// post inc                   var ++ 
-// pre  inc                   ++  var
+// // // post inc                   var ++ 
+// // // pre  inc                   ++  var
 
-// decreament                 -- = -1 
+// // // decreament                 -- = -1 
 
-// post dec                    var --
-// pre  dec                    --  var
+// // // post dec                    var --
+// // // pre  dec                    --  var
 
 
-// example 
+// // // example 
 
 
-let z1 = 5
+// // let z1 = 5
 
-++z1
+// // ++z1
 
-console.log(z1);
+// // console.log(z1);
 
-console.clear();
+// // console.clear();
 
-// your seaching element first find in variable side means. you can calculate that value side yet variable.
+// // // your seaching element first find in variable side means. you can calculate that value side yet variable.
 
-let z2 = 2     // null
+// // let z2 = 2     // null
 
-    z2 = --z2  // +1+2 = 3
+// //     z2 = --z2  // +1+2 = 3
 
-    console.log("z2 :", z2);
+// //     console.log("z2 :", z2);
 
 
-// your seaching element first find in value side means. you can calculate that entair value.
+// // // your seaching element first find in value side means. you can calculate that entair value.
 
-let z3 = 4   // null
+// // let z3 = 4   // null
 
-let z4 = ++z3 // ++4
+// // let z4 = ++z3 // ++4
 
-console.log("z3 :",z3); // 5
-console.log("z4 :",z4); // 5
+// // console.log("z3 :",z3); // 5
+// // console.log("z4 :",z4); // 5
 
     
 
 
-// Assignment operator 
+// // // Assignment operator 
 
-let val = 20
-let additionVal = 100
+// // let val = 20
+// // let additionVal = 100
 
-    // val = val + additionVal
+// //     // val = val + additionVal
 
-    val %= additionVal
+// //     val %= additionVal
 
-    console.log(val);
+// //     console.log(val);
     
 
 
 
 
-// comparision operator 
+// // // comparision operator 
 
 
-// meaning         operator           example          result 
+// // // meaning         operator           example          result 
 
 
-// lessThen           <                  5 < 4           false
+// // // lessThen           <                  5 < 4           false
 
-// greaterThen        >                  5 > 4           true 
+// // // greaterThen        >                  5 > 4           true 
 
-// lessThenEq         <=                 5 <= 5           true
+// // // lessThenEq         <=                 5 <= 5           true
 
-// greaterThen        >=                 10>=9            true
+// // // greaterThen        >=                 10>=9            true
 
-// loosyTypeEq        ==                 10 == "10"       true
+// // // loosyTypeEq        ==                 10 == "10"       true
 
-// loosyNotEq         !=                 10 != "10"       false
+// // // loosyNotEq         !=                 10 != "10"       false
 
-// strictlyTypeEq     ===                10 === "10"      false
+// // // strictlyTypeEq     ===                10 === "10"      false
 
-// strictlyNotEq      !==                10 !== 10        false
+// // // strictlyNotEq      !==                10 !== 10        false
 
 
 
 
 
-// example :- 
+// // // example :- 
 
 
-console.log(10 === 10);   // true
-console.log(10 !== "10"); // true
-console.log(10 == "10");  // true
-console.log(10 != "10");  // false
+// // console.log(10 === 10);   // true
+// // console.log(10 !== "10"); // true
+// // console.log(10 == "10");  // true
+// // console.log(10 != "10");  // false
 
 
-// Logical Operator 
+// // // Logical Operator 
 
 
-// AND    - &&
+// // // AND    - &&
 
-// true && true && true = true 
+// // // true && true && true = true 
 
-// false && true && true = false
+// // // false && true && true = false
 
 
-// OR     - ||
+// // // OR     - ||
 
 
-// false || false || false = false 
+// // // false || false || false = false 
 
-// true  || false || false = true
+// // // true  || false || false = true
 
 
-// NOT    - !
+// // // NOT    - !
 
 
-// !(true) = false , !(false) = true 
+// // // !(true) = false , !(false) = true 
 
-console.log("logical operator");
+// // console.log("logical operator");
 
 
-// Question 1
-console.log(25 > 15 && 10 < 20);  // true
+// // // Question 1
+// // console.log(25 > 15 && 10 < 20);  // true
 
-// Question 2
-console.log(50 <= 40 || 30 === 30); // true
+// // // Question 2
+// // console.log(50 <= 40 || 30 === 30); // true
 
-// Question 3
-console.log(!(100 > 50));  // false
+// // // Question 3
+// // console.log(!(100 > 50));  // false
 
-// Question 4
-console.log(20 == "20" && 15 !== "15"); // true
+// // // Question 4
+// // console.log(20 == "20" && 15 !== "15"); // true
 
-// Question 5
-console.log(45 >= 45 || 10 > 100); // true
+// // // Question 5
+// // console.log(45 >= 45 || 10 > 100); // true
 
-// Question 6
-console.log(75 != "75" || 25 < 30); // true
+// // // Question 6
+// // console.log(75 != "75" || 25 < 30); // true
 
-// Question 7
-console.log(60 === "60" && 90 >= 90); // false
+// // // Question 7
+// // console.log(60 === "60" && 90 >= 90); // false
 
-// Question 8
-console.log(!(35 <= 35) || 80 > 60);  // true
+// // // Question 8
+// // console.log(!(35 <= 35) || 80 > 60);  // true
 
-// Question 9
-console.log((40 > 20 && 15 < 10) || 50 === 50); // true
+// // // Question 9
+// // console.log((40 > 20 && 15 < 10) || 50 === 50); // true
 
-// Question 10
-console.log((70 !== "70") && !(25 > 30)); // true
+// // // Question 10
+// // console.log((70 !== "70") && !(25 > 30)); // true
 
 
 
 
-console.clear();
+// // console.clear();
 
 
-// Concatination  +
+// // // Concatination  +
 
 
-let y1 = "spider"
-let y2 = "man"
+// // let y1 = "spider"
+// // let y2 = "man"
 
-console.log(y1 + y2);
+// // console.log(y1 + y2);
 
 
-// Template string
+// // // Template string
 
 
-console.log(`${y1}${y2}`);
+// // console.log(`${y1}${y2}`);
 
 
 
-console.clear();
+// // console.clear();
 
 
 
 
-// Type Casting 
+// // // Type Casting 
 
 
-// 1. Implicit Type casting
+// // // 1. Implicit Type casting
 
 
 
 
-// String - string anything string
+// // // String - string anything string
 
-console.log("string type casting");
+// // console.log("string type casting");
 
-console.log(typeof("hello" + "hello"));
-console.log(typeof("hello" + 12));
-console.log(typeof("hello" + true));
-console.log(typeof("hello" + undefined));
-console.log(typeof("hello" + null));
+// // console.log(typeof("hello" + "hello"));
+// // console.log(typeof("hello" + 12));
+// // console.log(typeof("hello" + true));
+// // console.log(typeof("hello" + undefined));
+// // console.log(typeof("hello" + null));
 
-console.log(typeof("hello" + [1,2]));
-console.log(typeof("hello" + {k:4}));
+// // console.log(typeof("hello" + [1,2]));
+// // console.log(typeof("hello" + {k:4}));
 
 
-// number 
+// // // number 
 
-console.log("number type casting");
+// // console.log("number type casting");
 
-console.log(typeof(12 + "hi"));
-console.log(typeof(12 + 12));
-console.log(typeof(12 + true));
-console.log(typeof(12 + undefined));
-console.log(typeof(12 + null));
+// // console.log(typeof(12 + "hi"));
+// // console.log(typeof(12 + 12));
+// // console.log(typeof(12 + true));
+// // console.log(typeof(12 + undefined));
+// // console.log(typeof(12 + null));
 
-console.log(typeof(12 + [1,2]));
-console.log(typeof(12 + {h:5}));
+// // console.log(typeof(12 + [1,2]));
+// // console.log(typeof(12 + {h:5}));
 
 
-// boolean 
+// // // boolean 
 
-console.log("boolean type casting");
+// // console.log("boolean type casting");
 
-console.log(typeof(true + "hello"));
-console.log(typeof(true + 5));
-console.log(typeof(true + true));
-console.log(typeof(true + undefined));
-console.log(typeof(true + null));
+// // console.log(typeof(true + "hello"));
+// // console.log(typeof(true + 5));
+// // console.log(typeof(true + true));
+// // console.log(typeof(true + undefined));
+// // console.log(typeof(true + null));
 
-console.log(typeof(true + [1,2]));
-console.log(typeof(true + {k:5}));
+// // console.log(typeof(true + [1,2]));
+// // console.log(typeof(true + {k:5}));
 
 
-console.clear();
+// // console.clear();
 
 
-// 2. Explicit Type Casting
+// // // 2. Explicit Type Casting
 
 
-// constractor - Number
+// // // constractor - Number
 
-console.log(11 + Number("11"));
+// // console.log(11 + Number("11"));
 
 
-console.log(Number());
-console.log(Number(""));
-console.log(Number("hi"));
-console.log(Number("1234"));
-console.log(Number(1));
-console.log(Number(true));
-console.log(Number(false));
-console.log(Number(undefined));
-console.log(Number(null));
-console.log(Number([123,67]));
-console.log(Number({j:8}));
+// // console.log(Number());
+// // console.log(Number(""));
+// // console.log(Number("hi"));
+// // console.log(Number("1234"));
+// // console.log(Number(1));
+// // console.log(Number(true));
+// // console.log(Number(false));
+// // console.log(Number(undefined));
+// // console.log(Number(null));
+// // console.log(Number([123,67]));
+// // console.log(Number({j:8}));
 
 
-// Boolean constractor
+// // // Boolean constractor
 
 
-console.log(Boolean());
-console.log(Boolean(""));
-console.log(Boolean("abc"));
-console.log(Boolean("1234"));
-console.log(Boolean(0));
-console.log(Boolean(-1));
-console.log(Boolean(778));
-console.log(Boolean(true));
-console.log(Boolean(false));
-console.log(Boolean(undefined));
-console.log(Boolean(null));
-console.log(Boolean([1,2]));
-console.log(Boolean({h:4}));
+// // console.log(Boolean());
+// // console.log(Boolean(""));
+// // console.log(Boolean("abc"));
+// // console.log(Boolean("1234"));
+// // console.log(Boolean(0));
+// // console.log(Boolean(-1));
+// // console.log(Boolean(778));
+// // console.log(Boolean(true));
+// // console.log(Boolean(false));
+// // console.log(Boolean(undefined));
+// // console.log(Boolean(null));
+// // console.log(Boolean([1,2]));
+// // console.log(Boolean({h:4}));
 
 
 
-console.clear();
+// // console.clear();
 
 
-// Flow control Statement
+// // // Flow control Statement
 
 
 
-// 1. conditional statement
+// // // 1. conditional statement
 
-// 1. if statement 
+// // // 1. if statement 
 
-// if(condition){// statement}
+// // // if(condition){// statement}
 
-// if inside you gave the condition if true = allow code, condition if false = not allow inside.
+// // // if inside you gave the condition if true = allow code, condition if false = not allow inside.
 
 
 
 
-if(!5){
-    console.log("welcome");
-}
+// // if(!5){
+// //     console.log("welcome");
+// // }
 
-console.log("hello everyone");
+// // console.log("hello everyone");
 
 
 
-// 2. if else statement
+// // // 2. if else statement
 
-// if(condition){statement}else{statement}
+// // // if(condition){statement}else{statement}
 
-// condition = true allow the code in if inside. 
-// condition = false allow the code in else inside . 
+// // // condition = true allow the code in if inside. 
+// // // condition = false allow the code in else inside . 
 
-let voteAge = 17
+// // let voteAge = 17
 
-if(voteAge>=18){
-    console.log("we can vote");
+// // if(voteAge>=18){
+// //     console.log("we can vote");
     
-}else{
-    console.log("we can't vote");
+// // }else{
+// //     console.log("we can't vote");
     
-}
+// // }
 
 
-// 3. else if statement
+// // // 3. else if statement
 
-let hour = 28
+// // let hour = 28
 
 
-if(hour>=1 && hour <= 6){
-    console.log("early morning");
+// // if(hour>=1 && hour <= 6){
+// //     console.log("early morning");
     
-}else if(hour >=7 && hour <= 12){
-    console.log("good morning");
+// // }else if(hour >=7 && hour <= 12){
+// //     console.log("good morning");
     
-}else if(hour >= 13 && hour <= 16){
-    console.log("good afternoon");
+// // }else if(hour >= 13 && hour <= 16){
+// //     console.log("good afternoon");
     
-}else if(hour >= 17 && hour <=19){
-    console.log("good evening");
+// // }else if(hour >= 17 && hour <=19){
+// //     console.log("good evening");
     
-}else if(hour >= 20 && hour <= 24){
-    console.log("good night");
+// // }else if(hour >= 20 && hour <= 24){
+// //     console.log("good night");
     
-}else{
-    console.log("time invalid");
+// // }else{
+// //     console.log("time invalid");
     
-}
+// // }
 
 
-// 4. nested if statement
+// // // 4. nested if statement
 
 
-// // Army selection application 
+// // // // Army selection application 
 
-// let age =  prompt("enter your age")
-// let height =   prompt("enter your height give cm value")
-// let weight =  prompt("enter your weight give kg value")
+// // // let age =  prompt("enter your age")
+// // // let height =   prompt("enter your height give cm value")
+// // // let weight =  prompt("enter your weight give kg value")
 
 
-// if(age>=18){
-//     if(height >= 175){
-//         if(weight >= 75){
-//             alert("your selected congradulation");
+// // // if(age>=18){
+// // //     if(height >= 175){
+// // //         if(weight >= 75){
+// // //             alert("your selected congradulation");
             
-//         }else{
-//             console.log("your weight is not enough");
+// // //         }else{
+// // //             console.log("your weight is not enough");
             
-//         }
-//     }else{
-//         console.log("your height is not enough");
+// // //         }
+// // //     }else{
+// // //         console.log("your height is not enough");
         
+// // //     }
+// // // }else{
+// // //     console.log("your age is not enough");
+    
+// // // }
+
+
+
+// // // 5. switch statement
+
+
+// // // switch (condition) {
+// // //     case value: statement
+        
+// // //         break;
+
+// // //     default: statement
+// // //         break;
+// // // }
+
+
+
+// // let dayNumber = 50
+
+// // switch(dayNumber){
+// //     case 1 : console.log("monday"); break;
+// //     case 2 : console.log("tuesday"); break;
+// //     case 3 : console.log("wednesday"); break;
+// //     case 4 : console.log("thursaday"); break;
+// //     case 5 : console.log("friday"); break;
+// //     case 6 : console.log("saturday"); break;
+// //     case 7 : console.log("sunday"); break;
+
+// //     default: console.log("check your number");
+    
+    
+// // }
+
+
+
+
+
+
+
+
+// // // 2. looping statement 
+
+
+
+
+// // console.log(1);
+// // console.log(2);
+// // console.log(3);
+// // console.log(4);
+// // console.log(5);
+
+
+
+// // // for loop 
+
+// // // for(intialization ; condition ; iteration){
+// // //     statement
+// // // }
+
+// // for(let a = 1 ; a <= 5 ; a++){
+// //     console.log("for loop",a); // 1 , 2 ,3 , 4,5
+// // }
+
+
+// // // a = 1 ; 1 <= 5 = true ; 1++ = 2
+// // // a = 2 ; 2 <= 5 = true ; 2++ = 3
+// // // a = 3 ; 3 <= 5 = true ; 3++ = 4
+// // // a = 4 ; 4 <= 5 = true ; 4++ = 5
+// // // a = 5 ; 5 <= 5 = true ; 5++ = 6
+// // // a = 6 ; 6 <= 5 = false.
+
+// // // while loop 
+
+
+// // let val1 = 5       // 5 // 4 // 3 // 2 // 1 // 0  // -1
+
+// // while(val1 >= 10){  // -1 >= 0, = false
+
+// //     console.log("while loop ",val1); // 5 , 4 , 3 , 2 , 1 , 0 
+
+// //     val1-- // 5-- = 4 , 4-- = 3 , 3-- = 2 , 2--= 1 , 1-- = 0 , 0-- = -1
+    
+
+
+// // }
+
+
+// // // do while loop
+
+// // let val2 = 5 
+
+// // do{
+// //     console.log("do while ",val2);
+
+// //     val2--
+    
+// // }
+
+// // while(val2>=10)
+
+
+
+// // //  for of loop  - string , array , function
+
+// // // for(declration of variable){
+// // //     console.log(declration name);
+    
+// // // }
+
+
+// // let str = "javascript"
+// // let arr = ["hello","hi","welcome","namaste"]
+
+// // for(let a of arr){
+// //     console.log(a);
+    
+// // }
+
+
+// // //  for in loop  - object
+
+
+// // // let obj = {
+// // //     name1 : "kamal",
+// // //     role  : "trainer",
+// // //     sub   : "react js"
+// // // }
+
+
+// // // for(let b in obj){
+// // //     console.log(b , obj[b]);
+    
+// // // }
+
+
+
+// // // Function 
+
+
+
+// // // syntex :- 
+
+
+// // // function one(parameter){
+// // //     statement 
+// // //     return 
+// // //     yield
+// // // }
+
+// // // one()
+
+
+// // function one(){
+
+// //     console.log("batch36");
+    
+// // }
+
+// // one()
+
+
+
+// // function two(){
+
+// //     console.log("hello");
+
+// //     for(let i = 1; i <= 10 ; i++){
+// //         console.log(i);
+        
+// //     }
+
+
+// //     if(true){
+// //         console.log("welcome");
+        
+// //     }
+    
+// // }
+
+
+
+
+
+
+
+
+
+// // function three(a,b,c){
+
+// //     console.log(a);
+// //     console.log(b);
+// //     console.log(c);
+    
+    
+    
+
+// // }
+
+// // three("hello","welcome","batch36")
+
+
+
+
+
+
+// // function clgForm(name,department,cgpa){
+// //     console.log("name :",name);
+// //     console.log("department :",department);
+// //     console.log("cgpa :",cgpa);
+    
+// // }
+
+// // clgForm("kamal","ECE",8)
+// // clgForm("praveen","ECE",7)
+
+
+
+// // let employeeDetials = {
+// //     name1 : "livin",
+// //     department : "ECE",
+// //     cgpa       : 9
+
+// // }
+
+
+
+// // function four(){
+// //     console.log(employeeDetials.name1);
+    
+// // }
+
+// // four()
+
+
+
+
+
+
+
+// // scope
+
+
+// // var - global scope
+// // let - block scope
+// // const - block scope
+
+
+// function scopeCheck(){
+//     if(true){
+
+//         var g1 = "global scope"
+//         let g2 = "block scope"
+//         const g3 = "block scope1"
+
+//         console.log(g3);
+//         console.log(g2);
 //     }
-// }else{
-//     console.log("your age is not enough");
+
+//     console.log(g1);
     
+    
+// }
+
+// scopeCheck()
+
+
+
+// // hoisting 
+
+
+// console.log(d1);
+// var d1 = "one"
+
+
+
+// let d2 = "two"
+// console.log(d2);
+
+
+// const d3 = "three"
+// console.log(d3);
+
+
+
+
+
+
+
+
+
+
+// // Types Of function 
+
+
+// // Named function 
+
+// named("named function")
+// function named(parameter){
+
+//     console.log(parameter);
+    
+
 // }
 
 
 
-// 5. switch statement
+// // Annonymous function 
+
+// var Annonymous = function(parameter){
+//     console.log(parameter);
+    
+// }
+
+// Annonymous("Annonymous function")
 
 
-// switch (condition) {
-//     case value: statement
+// // Arrow function
+
+// var Arrow = (parameter)=>{
+//     console.log(parameter);
+    
+// }
+// Arrow("Arrow function")
+
+
+
+
+// // IIFE - self invoke function
+
+
+// (function(dress,discount){
+//     alert(`sale going on ${dress}, discount offer ${discount}%`);
+    
+// })("jeans",50)
+
+
+
+// Higherorder function callback function
+
+
+function function1(){
+    console.log("higher order fucntion");
+    
+}
+
+function function2(){
+    console.log("callback function");
+    
+}
+
+
+function1(function2())
+
+
+
+// generator function 
+
+
+function* gen(){
+    yield "10% cashback"
+    yield "100% cashback"
+    yield "40% cashback"
+    yield "50% cashback"
+    yield "better luck mext time"
+}
+
+let genVal = gen()
+
+console.log(genVal.next().value);
+console.log(genVal.next().value);
+console.log(genVal.next());
+console.log(genVal.next());
+console.log(genVal.next());
+
+
+if (genVal.next().done) {
+  console.log("value fully done");
+}
+
+
+
+
+// return 
+
+function five(){
+    return("hi");
+    
+}
+
+let dd = five()
+
+console.log(dd);
+
+
+
+function six(){
+
+    console.log(dd);
+    
+
+}
+
+six()
+
+
+
+
+
+
+// unCurrying Stracture 
+
+
+function hello(a,b,c){
+    console.log(a+b+c);
+    
+}
+
+
+hello(10,20,30)
+
+
+
+
+// currying stracture
+
+
+function a(a){
+    return function(b){
+        return function(c){
+            console.log(a+b+c);
+            
+        }
+    }
+}
+
+a(10)(20)(30)
+
+
+
+
+
+
+
+
+
+
+
+
+function scope(){
+    if(true){
+        var h = 12
+        let h1 = 13
+        const h2 = 14
+
         
-//         break;
-
-//     default: statement
-//         break;
-// }
-
-
-
-let dayNumber = 50
-
-switch(dayNumber){
-    case 1 : console.log("monday"); break;
-    case 2 : console.log("tuesday"); break;
-    case 3 : console.log("wednesday"); break;
-    case 4 : console.log("thursaday"); break;
-    case 5 : console.log("friday"); break;
-    case 6 : console.log("saturday"); break;
-    case 7 : console.log("sunday"); break;
-
-    default: console.log("check your number");
-    
-    
+    }
+    console.log(h2);
 }
 
-
-
-
-
-
-
-
-// 2. looping statement 
-
-
-
-
-console.log(1);
-console.log(2);
-console.log(3);
-console.log(4);
-console.log(5);
-
-
-
-// for loop 
-
-// for(intialization ; condition ; iteration){
-//     statement
-// }
-
-for(let a = 1 ; a <= 5 ; a++){
-    console.log("for loop",a); // 1 , 2 ,3 , 4,5
-}
-
-
-// a = 1 ; 1 <= 5 = true ; 1++ = 2
-// a = 2 ; 2 <= 5 = true ; 2++ = 3
-// a = 3 ; 3 <= 5 = true ; 3++ = 4
-// a = 4 ; 4 <= 5 = true ; 4++ = 5
-// a = 5 ; 5 <= 5 = true ; 5++ = 6
-// a = 6 ; 6 <= 5 = false.
-
-// while loop 
-
-
-let val1 = 5       // 5 // 4 // 3 // 2 // 1 // 0  // -1
-
-while(val1 >= 10){  // -1 >= 0, = false
-
-    console.log("while loop ",val1); // 5 , 4 , 3 , 2 , 1 , 0 
-
-    val1-- // 5-- = 4 , 4-- = 3 , 3-- = 2 , 2--= 1 , 1-- = 0 , 0-- = -1
-    
-
-
-}
-
-
-// do while loop
-
-let val2 = 5 
-
-do{
-    console.log("do while ",val2);
-
-    val2--
-    
-}
-
-while(val2>=10)
-
-
-
-//  for of loop  - string , array , function
-
-// for(declration of variable){
-//     console.log(declration name);
-    
-// }
-
-
-let str = "javascript"
-let arr = ["hello","hi","welcome","namaste"]
-
-for(let a of arr){
-    console.log(a);
-    
-}
-
-
-//  for in loop  - object
-
-
-let obj = {
-    name1 : "kamal",
-    role  : "trainer",
-    sub   : "react js"
-}
-
-
-for(let b in obj){
-    console.log(b , obj[b]);
-    
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// function
-
-// date
-
-
-
-
-
-
+scope()
