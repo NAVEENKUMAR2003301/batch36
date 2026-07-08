@@ -1243,8 +1243,580 @@ function scope(){
         const h2 = 14
 
         
+        console.log(h2);
     }
-    console.log(h2);
 }
 
 scope()
+
+
+console.clear();
+
+
+
+
+
+// dataStracture 
+
+
+// spread opearator 
+
+
+// array spread operator 
+
+
+// [...]
+
+
+let arr1 = [1,2,3,4]
+let arr2 = [5,6,7,8]
+
+
+let TotalArr = [...arr1,...arr2,9,10]
+
+console.log(TotalArr);
+
+
+// object spread operator
+
+// {...}
+
+
+let obj1 = {
+    name1 : "a",
+    role  : "trainee",
+    salary: 100000
+}
+
+let obj2 ={
+    name11 : "b",
+    role1  : "developer",
+    salary1: 400000
+}
+
+
+let TotalObj = {...obj1,...obj2}
+
+console.log(TotalObj);
+
+
+// rest operator
+
+// (...)
+
+function a3(a,b,...c){
+
+    console.log(a + b + c[0]);
+
+    console.log(c);
+    
+    
+
+  
+   
+    
+
+}
+
+a3(1,2,3,4,5,6,7,8,9)
+
+
+
+// Destracture
+
+
+// array destracture 
+
+
+let a4 = [1,2,3,4]
+
+
+let b1 = a4[0]
+let b2 = a4[1]
+let b3 = a4[2]
+let b4 = a4[3]
+
+console.log(b1 + b1 + b2 + b4 + b4);
+
+
+// destracture 
+
+
+let [c1,c2,c3,c4] = a4
+
+console.log(c1 + c1 + c2 + c4 + c4);
+
+
+
+// nested Array 
+
+let a5 = [1,2,3,[4,5,6,[7,8,[9]]]]
+
+let d1 = a5[0]
+let d2 = a5[1]
+let d3 = a5[2]
+let d4 = a5[3][0]
+let d5 = a5[3][1]
+let d6 = a5[3][2]
+let d7 = a5[3][3][0]
+let d8 = a5[3][3][1]
+let d9 = a5[3][3][2][0]
+
+console.log(d1,d2,d3,d4,d5,d6,d7,d8,d9);
+
+
+let [e1,e2,e3,[e4,e5,e6,[e7,e8,[e9]]]] = a5
+
+console.log(e1,e2,e3,e4,e5,e6,e7,e8,e9);
+
+
+
+// object destracture 
+
+
+let obj = {
+    name2 : "john",
+    role  : "dev ops",
+    salary: 700000
+}
+
+
+let g1 = obj.name2
+let g2 = obj.role
+let g3 = obj.salary
+
+
+console.log(g1,g2,g3);
+
+
+let {name2 , role , salary} = obj
+
+console.log(name2,role , salary);
+
+
+console.clear();
+
+
+
+
+
+// array advance concept 
+
+
+
+let arr = [1,2,3,4,5,"hello",true,undefined,null,[3,4],{k:5}]
+
+console.log(arr);
+console.log(arr[0]);
+
+console.log(arr[arr.length-1]);
+
+
+// homogenious
+
+// hetrogenious 
+
+// flexible
+
+
+// adding method - you can add multiple value.
+// remove method - you can remove single value.
+
+
+// array manipulation method 
+
+let ab = [1,2,3]
+// 1. push()
+// we can add the value array last side - add
+ab.push(4,5,6,7)
+// 2. pop()
+// we can remove the value array last side - rm
+
+ab.pop()
+
+
+// 3. shift()
+// we can remove the value array first side - rm
+
+ab.shift()
+
+
+// 4. unshift()
+// we can add the value array first side - add
+ab.unshift(0,1)
+
+
+console.log(ab);
+
+
+
+
+// 5. splice(// starting Index , // delete count , // adding value) 
+
+
+let h1 = [1,2,3,40,50,60,7,8,9,10]
+
+h1.splice(3,3,4,5,6)
+
+console.log(h1);
+
+
+console.clear();
+
+
+
+// Array merge method
+
+
+
+// concat
+
+let ar1 = [1,2,3,4]
+let ar2 = [5,6,7,8]
+
+let totalAr = ar1.concat(ar2)
+
+console.log(totalAr);
+
+
+// slice
+
+
+let ad1 = [1,2,3,40,50,60,7,8,9,10]
+
+let sliceval1 = ad1.slice(3,6)  // si , ei + 1
+
+
+console.log(sliceval1);
+
+
+// fill
+
+
+let ad2 = [1,2,3,4] // 1,2,3,"four"
+
+ad2.fill("four",3,4) // value , si , ei + 1
+
+console.log(ad2);
+
+
+// includes
+
+
+let ad3 = [5,665,3,23,776,54,2,1]
+
+let includes1 = ad3.includes(51)
+
+console.log(includes1);
+
+
+// indexOf()
+
+
+let ad4 = [1,2,3,4,5,4,3,2,1]
+
+let indexOf1 = ad4.indexOf(3,3) // "value", "from index"
+
+console.log(indexOf1);
+
+
+// lastIndexOf()
+
+let lastIndexOf1 = ad4.lastIndexOf(3,5)
+
+console.log(lastIndexOf1);
+
+
+
+
+// // reverse()
+
+// console.log(sort1.reverse());
+
+
+// sort()
+
+let ad6 = [2000,3,9,13445,7,8] /// 2.000 < 3
+
+let sort1 = ad6.sort()
+
+console.log(sort1);
+
+
+// flat
+
+let ad7 = [1,2,[4,5,[7,8,[9]]]]
+
+console.log(ad7.flat(Infinity));
+
+
+console.clear();
+
+
+// Array higher order method
+
+let games = ["COD","PUBG","COC","FF","NFS"]
+
+
+// function one(){
+//     console.log("1");
+    
+// }
+
+// function two(){
+//     console.log("2");
+    
+// }
+
+// one(two())
+
+
+// forEach()
+
+let newForeach = games.forEach((currentElement,indexNumber,TotalArray)=>{
+    return(currentElement);
+    
+      
+})
+
+console.log(newForeach);
+
+
+
+// map()
+
+let newMap = games.map((c,i,t)=>{
+
+    return(c);
+    
+    
+    
+})
+
+console.log(newMap);
+
+
+// filter()
+
+let employee = [
+    {name : "a" , salary : 130000},
+    {name : "b" , salary : 580000},
+    {name : "c" , salary : 130000},
+    {name : "d" , salary : 290000},
+    {name : "e" , salary : 150000}
+]
+
+
+let newFilter = employee.filter((c,i,t)=>{
+
+    return c.salary <= 150000
+
+})
+
+console.log(newFilter);
+
+
+// find()
+
+let newFind = employee.find((c,i,t)=>{
+
+    return c.salary <= 150000;
+
+})
+
+console.log(newFind);
+
+employee = [
+  { name: "a", salary: 130000 },
+  { name: "b", salary: 580000 },
+  { name: "c", salary: 130000 },
+  { name: "d", salary: 290000 },
+  { name: "e", salary: 150000 },
+];
+
+// reduce()
+
+
+let newReduce = employee.reduce((acc,c,i,t)=>{
+
+    return acc + c.salary
+
+    //      0  + 13  = 13
+    //      13 + 58  = 71
+    //      71 + 13  = 84
+    //      84 + 29  = 113
+    //      113 + 15 = 128
+
+    //      128 + null = 128
+
+},0) // 13 // 71 // 84 // 113 // 128
+
+console.log(newReduce);
+
+
+
+// some() - or 
+
+let some1 = [1,2,3,4]
+
+let someVal = some1.some((c,i,t)=>{
+
+    return  c % 2 == 0
+
+            // 1 % 2 == 0 false 
+            // 2 % 2 == 0 true 
+            // 3 % 2 == 0 false
+            // 4 % 2 == 0 true 
+
+            // false || true || false || true = true
+
+})
+
+console.log(someVal);
+
+// every() - and
+
+
+let every1 = [2,2,2,2]
+
+let everyVal = every1.every((c,i,t)=>{
+
+    return i % 2 == 0 
+
+        // 0 % 2 == 0   true
+        // 1 % 2 == 0   false    
+
+})
+
+console.log(everyVal);
+
+
+
+
+
+// arr to str 
+
+
+// toString()
+
+let ab1 = [1,2,3]
+
+console.log(ab1.toString());
+
+
+// join()
+
+console.log(ab1.join("hello"));
+
+
+// sort()
+
+
+let aa = [1,34,2,678,986,22,1435]
+
+
+let sortVal = aa.sort((a,b)=>{
+
+    return b - a
+
+})
+
+console.log(sortVal);
+
+
+console.clear();
+
+
+
+// string advance concept
+
+let str = "javascript"
+// charAt(),  index   -- >   value
+
+console.log(str.charAt(2));
+
+
+// charCodeAt(),  index  -- > asscii value
+
+console.log(str.charCodeAt(5));
+
+
+// length, 
+
+console.log(str.length);
+
+
+
+// slice(), 
+str = "javascript";
+
+
+console.log(str.slice(2,5));
+
+
+// toUpperCase(), 
+
+str = "Javascript";
+
+console.log(str.toUpperCase());
+
+
+// toLowerCase(), 
+
+console.log(str.toLowerCase());
+
+
+// trim(),
+
+str = " javascript ";
+
+console.log(str.trim()[0]);
+console.log(str.trimStart());
+console.log(str.trimEnd());
+
+
+// indexOf(), v -- > i
+
+str = "javascriapt";
+
+console.log(str.indexOf("a",2)); // v , fI
+
+
+// lastIndexOf()
+
+console.log(str.lastIndexOf("a",7));
+
+
+
+// replace(),
+
+str = "javascriptjava";
+
+console.log(str.replace("java","python")); //java , // python 
+console.log(str.replaceAll("java","python")); //java , // python 
+
+
+
+// includes(),
+str = "javascript";
+
+console.log(str.includes("z"));
+
+// startsWith(), 
+
+console.log(str.startsWith("J"));
+
+// endsWith()
+
+console.log(str.endsWith("t"));
+
+
+
+// split(), 
+
+str = "java-script";
+
+console.log(str.split("s"));
+
+
+
