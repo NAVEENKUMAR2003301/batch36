@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO</title>
+</head>
+<style>
+    .active{
+        font-size: 30px;
+        font-weight: 600;
+        background-color: aqua;
+
+        animation: left .5s linear;
+    }
+
+    .active:hover{
+        background-color: red;
+        transition: all .5s;
+    }
+
+    .active:hover::after{
+        content: "delete";
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: end;
+    }
+    @keyframes left{
+        0%{transform: translateX(-100px);}
+        100%{transform: translateX(0px);}
+    }
+</style>
+<body>
+
+
+    <input type="text">
+    <button>add</button>
+
+    <ol></ol>
+
+
+
+
+    <script>
+
+        // selecting 
+
+
+        let input = document.querySelector("input")
+        let button= document.querySelector("button")
+        let ol    = document.querySelector("ol")
+
+
+        button.addEventListener("click",()=>{
+            let inputVal = input.value
+            // ol.innerText = inputVal
+
+            let li = document.createElement("li")
+            li.innerText = inputVal
+
+            li.setAttribute("class","active")
+
+            ol.append(li)
+
+            li.addEventListener("click",()=>{
+                li.remove()
+            })
+            input.value= ""
+        })
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

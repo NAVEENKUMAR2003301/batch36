@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: auto;
+}
+
+body > .api {
+    height: auto;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    gap: 20px;
+}
+
+body > .api > div {
+    width: 350px;
+    height: 450px;
+    background-color: aqua;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 20px;
+    border: 10px solid black;
+    border-radius: 12px;
+
+    outline: none;
+}
+
+body > .api > div > h1 {
+    font-size: 20px;
+    text-align: center;
+}
+
+body > .api > div >img {
+    width: 200px;
+    height: 200px;
+}
+
+body > .api > div > p {
+    font-size: 12px;
+    text-align: justify;
+}
